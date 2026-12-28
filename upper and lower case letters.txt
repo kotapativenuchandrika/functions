@@ -1,0 +1,19 @@
+#include<stdio.h>
+int main(){
+    char i;
+    printf("Upper case letters:\n");
+    i ='A';
+    while(i <='Z')
+    {
+        printf("%c ",i);
+        i++;
+    }
+    printf("\nLower case letters:\n");
+    i ='a';
+    while(i <='z')
+    {
+        printf("%c ",i);
+        i++;
+    }
+    return 0;
+    }
